@@ -1,6 +1,6 @@
 // Red primero (para recibir actualizaciones); si no hay internet, usa la copia guardada.
 // Al publicar: subir VER aquí y APPV en index.html. La página muestra "Hay una versión nueva" y activa este SW con un mensaje.
-const VER = 11;
+const VER = 12;
 const CACHE = 'marmagico-v' + VER;
 const MCACHE = 'marmagico-music-v1'; // la música va aparte: no se vuelve a bajar en cada versión
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
